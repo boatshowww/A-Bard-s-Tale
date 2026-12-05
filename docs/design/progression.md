@@ -20,15 +20,9 @@ It's an RPG, so the character gets stronger over time through:
 | Quests | Towns | Reputation, items, knowledge |
 | Reading | End of day | Knowledge, and eventually spells |
 
-## Music interaction
+## Music
 
-Music is central to the character and the world, but how players actually interact with it isn't decided yet. Options:
-
-- **Real composing:** players write melodies in a simple in-game tool.
-- **Rhythm/performance minigame:** players perform pieces they've learned.
-- **Summary/shortcut:** composing and practicing are menu actions that cost time and raise skills.
-
-**Open question.** Also to decide: does the quality of a composition affect performances or reputation?
+Players build songs by pairing a classical tune snippet with lyrics, choosing from pre-written lines in a chosen tone or writing their own. They start with one instrument and collect more. Optional nightly practice raises performance skill. Full details: [music.md](music.md).
 
 ## Open questions
 

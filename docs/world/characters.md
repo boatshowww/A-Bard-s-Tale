@@ -5,6 +5,7 @@
 - From humble beginnings, with family or community ties to performance, music and storytelling.
 - Wants to travel, see the world, have adventures and learn.
 - Wants to become a great bard, and one day a mage.
+- The player chooses a starting instrument at the beginning of the journey.
 - **Open questions:** name, gender (or chosen by the player?), hometown, family.
 
 ## Arthurian cast

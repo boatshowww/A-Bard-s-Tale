@@ -8,7 +8,7 @@
    - quests
    - reputation to earn
    - knowledge to gain (books, teachers, lore)
-3. **End of day.** Finish the day with tasks that raise skills: reading, composing and making music. Then sleep.
+3. **End of day.** Finish the day with tasks that raise skills: reading, composing, and practicing your instrument (optional, raises performance skill; see [music](music.md)). Then sleep.
 
 The cycle repeats, and new areas, items and skills open up over time.
 

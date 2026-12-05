@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 2026-12-05: Music minigame
+- Songs = a short classical tune snippet (free for commercial use) + short stanzas of lyrics.
+- Lyrics are built from pre-written options in a tonality the player chooses, or written freely by the player.
+- The player chooses a starting instrument and collects more over time.
+- Optional nightly practice raises performance skill.
+- Use only our own arrangements or CC0/public-domain recordings, not just public-domain compositions.
+
 ## 2026-12-05: Initial design direction
 - Working title *A Bard's Tale* (expected to change).
 - Genre: GBA-style top-down action RPG, Zelda-like, built around spells and stealth instead of swordplay.

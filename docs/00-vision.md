@@ -28,4 +28,3 @@ Quaint charm and real fantasy magic, alongside danger and tragedy. The world is 
 ## Open questions
 
 - Final title.
-- How hands-on the music is: real composing, or a shortcut/summary mechanic? (See [progression](design/progression.md).)
