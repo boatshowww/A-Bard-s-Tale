@@ -7,7 +7,7 @@ Newest first.
 - Lyrics are built from pre-written options in a tonality the player chooses, or written freely by the player.
 - The player chooses a starting instrument and collects more over time.
 - Optional nightly practice raises performance skill.
-- Use only our own arrangements or CC0/public-domain recordings, not just public-domain compositions.
+- Audio: transpose the original public-domain sheet music for each in-game instrument. No external recordings.
 
 ## 2026-12-05: Initial design direction
 - Working title *A Bard's Tale* (expected to change).

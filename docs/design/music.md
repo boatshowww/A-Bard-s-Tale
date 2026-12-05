@@ -18,11 +18,11 @@ The finished song becomes part of your repertoire to perform at inns.
 - **Practicing each night** raises your performance skills.
 - Practice is **optional**. It's one of the end-of-day activities (see [core loop](core-loop.md)).
 
-## Licensing
+## Audio source
 
-- Classical *compositions* are usually in the public domain, but **recordings, and many modern editions or arrangements, are not**.
-- Use only audio we arrange or sequence ourselves (chiptune/GBA-style fits well), or audio that's clearly marked CC0/public domain. Note the source of every tune in a credits list.
-- Avoid works by composers who died less than about 70 years ago (still under copyright in the UK/EU).
+- Start from the **original public-domain sheet music** and **transpose/arrange it for each in-game instrument**. No external recordings are used.
+- Work from scores that are actually public domain (old printed editions, or sources like IMSLP marked public domain). Modern edited editions can carry their own copyright.
+- Avoid composers who died less than about 70 years ago. Keep a credits list of every piece used.
 
 ## Open questions
 
