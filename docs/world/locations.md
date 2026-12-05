@@ -9,7 +9,7 @@ Specific places are undecided.
 
 ## Recurring place types
 
-- **Wilderness areas.** Hunting, foraging, stealth, dangerous enemies, practicing music.
+- **Wilderness areas.** Stealth, optional trapping and foraging, dangerous enemies, practicing music.
 - **Towns.** Each has an inn (performing, rest), quest givers, and sources of knowledge.
 
 ## Open questions

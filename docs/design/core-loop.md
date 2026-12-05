@@ -2,7 +2,7 @@
 
 ## The cycle
 
-1. **Wilderness.** Head out into a wild area and fend for yourself. Hunt and forage for food (often using stealth), and slip past enemies too strong to fight. You can also practice and compose music while out in the wild.
+1. **Wilderness.** Head out into a wild area and fend for yourself. Live off the food you prepared and brought, and slip past enemies too strong to fight. You can also practice and compose music while out in the wild.
 2. **Town.** When you leave a wilderness area you reach a town. Each town has an inn, plus:
    - a chance to perform
    - quests
@@ -15,7 +15,7 @@ The cycle repeats, and new areas, items and skills open up over time.
 ## Survival
 
 - **Day/night cycle.** Affects what you can do and what's out in the world.
-- **Hunger.** Food comes from hunting, foraging and towns.
+- **Hunger.** Food comes mainly from **preparation and trade**: buy, barter or earn food in town, and pack enough before heading into the wilderness. Advanced survival skills such as trapping and foraging are **optional** and can be learned later.
 - **Sleep.** Ends the day and is when end-of-day skill tasks happen.
 
 ## Open questions

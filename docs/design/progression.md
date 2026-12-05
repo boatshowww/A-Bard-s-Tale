@@ -14,7 +14,8 @@ It's an RPG, so the character gets stronger over time through:
 
 | Activity | Where | What it builds |
 |---|---|---|
-| Hunting, stealth, fighting | Wilderness | Survival and action skills |
+| Stealth, fighting | Wilderness | Action skills |
+| Trapping, foraging (optional, learned) | Wilderness | Survival skills |
 | Practicing and composing | Wilderness or end of day | Music/performance |
 | Performing | Town inns | Reputation, money, music skill |
 | Quests | Towns | Reputation, items, knowledge |

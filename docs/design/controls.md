@@ -7,5 +7,5 @@ Taken from the engine setup decisions. Not part of the first design brain dump.
 
 ## Open questions
 
-- Buttons for stealth (crouch/sneak), bow, spells and music. The GBA layout has few buttons, so what goes on A/B and what goes in menus?
+- Buttons for stealth (crouch/sneak), spells and music. The GBA layout has few buttons, so what goes on A/B and what goes in menus?
 - Touch layout once stealth and spells are added.

@@ -10,7 +10,7 @@ A young performer from humble beginnings sets out to see the world, have adventu
 
 ## Pillars
 
-1. **Underdog adventurer.** You are not a knight. A dagger and a hunting bow won't win straight fights, so stealth, wits and later spells come first.
+1. **Underdog adventurer.** You are not a knight. A simple dagger won't win straight fights, so stealth, wits and later spells come first.
 2. **The bard's life.** Performing, composing, storytelling and reading are core to the character and how they grow. They are not side activities.
 3. **Survival rhythm.** Day and night, hunger and sleep make a daily cycle of wilderness, town and rest you repeat.
 4. **Growth into magic.** Your path goes from bard to mage. Spells come later, as you earn the knowledge.
