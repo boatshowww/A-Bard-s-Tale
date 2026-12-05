@@ -8,6 +8,11 @@
 
 The finished song becomes part of your repertoire to perform at inns.
 
+## Sheet music on screen
+
+- The game **displays the sheet music** for each tune, so players get exposure to written music.
+- **Open questions:** shown while composing, practicing, performing, or all three? Should the notation fit the pixel-art style or be crisp vector? Highlight notes as they play? Show it in the selected instrument's transposition?
+
 ## Instruments
 
 - Choose a **starting instrument** when the journey begins.

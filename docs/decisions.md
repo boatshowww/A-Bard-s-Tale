@@ -8,6 +8,7 @@ Newest first.
 - The player chooses a starting instrument and collects more over time.
 - Optional nightly practice raises performance skill.
 - Audio: transpose the original public-domain sheet music for each in-game instrument. No external recordings.
+- The game displays the sheet music so players see written music.
 
 ## 2026-12-05: Initial design direction
 - Working title *A Bard's Tale* (expected to change).
