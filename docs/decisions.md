@@ -5,6 +5,7 @@ Newest first.
 ## 2026-12-05: Stealth
 - Sneak is a mode you toggle with a button (Elder Scrolls style).
 - Detection depends on base stealth skill, line of sight, obscuring terrain, darkness, and noise (from movement speed and gear).
+- Detection is shown by an eye over each NPC's head: gray, brightening as awareness grows, flashing red on detection.
 - No bow in the starting gear. You start with only a dagger.
 - Food comes mainly from preparation and trade. Trapping and foraging are optional skills you can learn.
 

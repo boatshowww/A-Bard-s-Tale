@@ -17,6 +17,12 @@
   - **Noise**: comes from movement speed and gear (heavier or louder gear makes more noise)
 - With line of sight and darkness, enemies can see you. Noise lets them hear you even when they can't see you.
 
+### Detection indicator
+
+- An **eye icon appears over the head** of each NPC who could notice you.
+- It starts **gray** and gets **brighter** as their awareness of you builds.
+- It **flashes red** when you're detected.
+
 ## Starting kit
 
 - Basic dagger (no bow)
@@ -28,7 +34,7 @@
 
 ## Open questions
 
-- How detection is shown: a detection meter or eye icon, enemy alert states (unaware, suspicious, alerted)?
+- Does awareness fade back down if you break line of sight? What do NPCs do once the eye flashes red?
 - Stealth bonuses: sneak attacks with the dagger?
 - Which button toggles sneak on the limited GBA-style layout and touch controls?
 - What happens when you're spotted: flee, fight, talk your way out?
