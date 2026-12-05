@@ -22,6 +22,7 @@
 - An **eye icon appears over the head** of each NPC who could notice you.
 - It starts **gray** and gets **brighter** as their awareness of you builds.
 - It **flashes red** when you're detected.
+- When you **break line of sight**, awareness fades on a timer. A higher stealth stat makes it fade faster.
 
 ## Starting kit
 
@@ -34,7 +35,7 @@
 
 ## Open questions
 
-- Does awareness fade back down if you break line of sight? What do NPCs do once the eye flashes red?
+- What do NPCs do once the eye flashes red? Can a red (fully detected) eye fade back too?
 - Stealth bonuses: sneak attacks with the dagger?
 - Which button toggles sneak on the limited GBA-style layout and touch controls?
 - What happens when you're spotted: flee, fight, talk your way out?
