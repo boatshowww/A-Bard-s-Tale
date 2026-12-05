@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-05: Stealth
+- Sneak is a mode you toggle with a button (Elder Scrolls style).
+- Detection depends on base stealth skill, line of sight, obscuring terrain and movement speed.
+
 ## 2026-12-05: Music minigame
 - Songs = a short classical tune snippet (free for commercial use) + short stanzas of lyrics.
 - Lyrics are built from pre-written options in a tonality the player chooses, or written freely by the player.
